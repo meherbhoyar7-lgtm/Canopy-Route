@@ -153,7 +153,7 @@ export default function MapView({
   const flyTarget = !hasRoute ? (destination || origin) : null;
 
   return (
-    <div className="relative w-full h-full">
+    <div className="absolute inset-0">
       {/* ── Placement Mode Indicator ── */}
       {placementMode && (
         <div className="absolute top-4 left-1/2 -translate-x-1/2 z-[1000] glass rounded-xl px-4 py-2.5 flex items-center gap-2.5 shadow-xl shadow-black/30 animate-scale-in">
